@@ -1,5 +1,5 @@
 {
-  "key": "CMCC-1001",
+  "key": "CHG-1001",
   "summary": "Production deployment for customer portal update",
   "fields": {
     "change_type": "Normal",
